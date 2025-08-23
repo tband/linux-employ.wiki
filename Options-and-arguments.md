@@ -1,6 +1,6 @@
 # Installation media
 You have to specify where the installation medium resides and if you want to make modifications (writable or read-only). There are three options: 
-1. read-only iso if the ISO is completely prepared for installation and modifications are needed.
+1. read-only iso if the ISO is completely prepared for installation and no modifications are needed.
 2. Writable iso to which preseed data will be added. This works with Mint 22.1 or 22.2 which you download in advance.
 3. Cubic workarea. This is a by product from using Cubic and will directly be served to clients to install.
 ## --iso
